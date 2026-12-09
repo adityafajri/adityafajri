@@ -31,22 +31,22 @@
   </tr>
   <tr>
     <td width="280" valign="top">
-      <sub><samp><b>01 // HEAVY ROTATION</b></samp></sub>
+      <sub><samp><b>01 // ON LOOP</b></samp></sub>
       <br><br>
       <sub>
-        <samp>▸ Start over!</samp><br>
-        <samp>▸ Jigoujitoku</samp><br>
-        <samp>▸ I want tomorrow to come</samp><br>
-        <samp>▸ Nothing special</samp>
+        <samp>▸ マモリビト</samp><br>
+        <samp>▸ We got your back</samp><br>
+        <samp>▸ 1mmも飛ばない鳥</samp><br>
+        <samp>▸ Tokyo Snow</samp>
       </sub>
     </td>
     <td width="280" valign="top">
       <sub><samp><b>02 // SIDE QUESTS</b></samp></sub>
       <br><br>
       <sub>
-        <samp>▸ <a href="https://github.com/USERNAME_KAMU/repo-1">nama-project-1</a></samp><br>
-        <samp>▸ <a href="https://github.com/USERNAME_KAMU/repo-2">nama-project-2</a></samp><br>
-        <samp>▸ <a href="https://github.com/USERNAME_KAMU/dotfiles">dotfiles</a></samp>
+        <samp>▸ <a href="https://github.com/adityafajri#">eikyuufumetsu [wip]</a></samp><br>
+        <samp>▸ <a href="https://github.com/adityafajri#">mimi player [local]</a></samp><br>
+        <samp>▸ <a href="https://github.com/adityafajri#">random scripts [private]</a></samp>
       </sub>
     </td>
     <td width="280" valign="top">
