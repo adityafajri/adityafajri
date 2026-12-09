@@ -1,17 +1,15 @@
 <p align="right">
   <samp>01:42 ───●────────── 04:19 &nbsp; ◁ &nbsp;❚❚&nbsp; ▷</samp><br>
-  <sub><samp>NOW SPINNING — 櫻坂46 / START OVER!</samp></sub>
+  <sub><samp>NOW PLAYING — 櫻坂46 / マモリビト</samp></sub>
 </p>
 
 <table>
   <tr>
     <td colspan="2" width="560" valign="top">
-      <samp><b>NAMA_KAMU</b> // personal archive</samp>
+      <samp><b>Leontyne</b> // personal archive</samp>
       <br><br>
       <p>
-        Tempat nyimpen eksperimen kode, script iseng, dan project tengah malam.
-        Bukan etalase CV—cuma ruang ngulik sambil muter <ruby>櫻坂46<rt>sakurazaka46</rt></ruby>
-        atau nonton ulang <i>SokoSaku</i>.
+        dumping ground for random scripts, code experiments, and 2am projects. not a portfolio, just me messing around while Sakurazaka46 plays in the background..
       </p>
       <p>
         <kbd>typescript</kbd>
@@ -31,7 +29,7 @@
     <td width="280" align="center" valign="middle">
       <img src="./katsumata-haru-sakurazaka46.gif" width="240" alt="mood" />
       <br>
-      <sub><samp>ekspresi pas kode jalan tapi gak tau kenapa</samp></sub>
+      <sub><samp>my face when the code runs on pure vibes</samp></sub>
     </td>
   </tr>
   <tr>
