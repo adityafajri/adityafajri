@@ -51,7 +51,7 @@
       </sub>
     </td>
     <td width="280" valign="top">
-      <sub><samp><b>03 // LINER NOTES</b></samp></sub>
+      <sub><samp><b>03 // META</b></samp></sub>
       <br><br>
       <sub>
         <samp>site &nbsp;&nbsp;: eikyuufumetsu.fyi</samp><br>
