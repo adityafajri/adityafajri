@@ -66,7 +66,7 @@
   <summary><sub><samp>▸ b-sides & random notes</samp></sub></summary>
   <blockquote>
     <sub>
-      thanks for visiting, emuach.
+      thanks for visiting, emuach
     </sub>
   </blockquote>
 </details>
