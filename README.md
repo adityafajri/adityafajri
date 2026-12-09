@@ -54,8 +54,8 @@
       <br><br>
       <sub>
         <samp>site &nbsp;&nbsp;: eikyuufumetsu.fyi</samp><br>
-        <samp>tz &nbsp;&nbsp;&nbsp;: UTC+7</samp><br>
-        <samp>lang : id / en / jp</samp><br>
+        <samp>tz &nbsp;&nbsp;&nbsp;&nbsp;: UTC+7</samp><br>
+        <samp>lang &nbsp;&nbsp;: id / en / jp</samp><br>
         <samp>since &nbsp;: questionable</samp>
       </sub>
     </td>
