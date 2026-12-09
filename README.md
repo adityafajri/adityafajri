@@ -1,5 +1,5 @@
 <p align="right">
-  <samp>01:42 ───●────────── 04:19 &nbsp; ◁ &nbsp;❚❚&nbsp; ▷</samp><br>
+  <samp>01:42 ───●────────── 05:44 &nbsp; ◁ &nbsp;❚❚&nbsp; ▷</samp><br>
   <sub><samp>NOW PLAYING — 櫻坂46 / マモリビト</samp></sub>
 </p>
 
@@ -12,17 +12,14 @@
         dumping ground for random scripts, code experiments, and 2am projects. not a portfolio, just me messing around while Sakurazaka46 plays in the background..
       </p>
       <p>
+        <kbd>javascript</kbd>
         <kbd>typescript</kbd>
         <kbd>next.js</kbd>
         <kbd>python</kbd>
-        <kbd>linux</kbd>
-        <kbd>git</kbd>
       </p>
       <sub>
         <samp>
-          <a href="https://x.com/USERNAME_KAMU">x.com</a> ·
-          <a href="https://instagram.com/USERNAME_KAMU">instagram</a> ·
-          <a href="https://open.spotify.com/user/USERNAME_KAMU">spotify</a>
+          <a href="https://x.com/aries_silver00">x.com</a>
         </samp>
       </sub>
     </td>
