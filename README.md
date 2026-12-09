@@ -19,7 +19,8 @@
       </p>
       <sub>
         <samp>
-          <a href="https://x.com/aries_silver00">x.com</a>
+          <a href="https://x.com/aries_silver00">x.com</a> ·
+          <a href="https://www.last.fm/user/adityafajri">last.fm</a>
         </samp>
       </sub>
     </td>
