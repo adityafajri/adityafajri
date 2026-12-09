@@ -53,10 +53,10 @@
       <sub><samp><b>03 // LINER NOTES</b></samp></sub>
       <br><br>
       <sub>
-        <samp>oshi &nbsp;&nbsp;: [nama member]</samp><br>
-        <samp>era &nbsp;&nbsp;&nbsp;: 6th–10th single</samp><br>
-        <samp>weekly : soko magattara?</samp><br>
-        <samp>sleep &nbsp;: questionable</samp>
+        <samp>site &nbsp;&nbsp;: eikyuufumetsu.fyi</samp><br>
+        <samp>tz &nbsp;&nbsp;&nbsp;: UTC+7</samp><br>
+        <samp>lang : id / en / jp</samp><br>
+        <samp>since &nbsp;: questionable</samp>
       </sub>
     </td>
   </tr>
@@ -66,8 +66,7 @@
   <summary><sub><samp>▸ b-sides & random notes</samp></sub></summary>
   <blockquote>
     <sub>
-      <samp>"何歳の頃に戻りたいのか？"</samp><br>
-      Catatan tambahan, arsip kecil, atau list MV favorit bisa disembunyikan di sini biar halaman depan tetap bersih.
+      thanks for visiting, emuach.
     </sub>
   </blockquote>
 </details>
